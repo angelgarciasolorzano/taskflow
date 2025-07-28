@@ -4,6 +4,7 @@ import { PrismaClient } from "@/generated/prisma";
 import { TypeBoxTypeProvider } from "@fastify/type-provider-typebox";
 
 import { envPlugin, prismaPlugin } from "@/plugins";
+import { userRoute } from "@/routes";
 import { EnvVars } from "@/schemas";
 
 declare module "fastify" {
@@ -18,6 +19,7 @@ export async function createApp() {
 
   await fastify.register(envPlugin);
   await fastify.register(prismaPlugin);
+  await fastify.register(userRoute);
 
   return fastify;
 };
