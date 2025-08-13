@@ -118,3 +118,18 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  .animate-shine {
+    animation: shine 5s linear infinite;
+  }
+
+  @keyframes shine {
+    0% {
+      background-position: 100%;
+    }
+    100% {
+      background-position: -100%;
+    }
+  }
+}
