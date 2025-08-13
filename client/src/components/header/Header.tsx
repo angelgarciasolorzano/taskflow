@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+
 import { Button } from "../ui/button";
 
 function Header() {
@@ -29,7 +30,7 @@ function Header() {
         </motion.div>
       </nav>
     </header>
-  )
+  );
 }
 
 export default Header;

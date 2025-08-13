@@ -1,5 +1,6 @@
-import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
+import { motion } from "motion/react";
+
 import { Button } from "@/components/ui/button";
 
 import ShinyText from "@/blocks/TextAnimations/ShinyText/ShinyText";
@@ -27,8 +28,8 @@ function Home() {
         transition={{ duration: 1 }}
         className="mt-8 text-center text-gray-200 max-w-2xl"
       >
-        Con Taskflow, puedes gestionar tus tareas y proyectos de manera eficiente y organizada,
-        sin importar la ubicación geográfica o la disponibilidad de los recursos.
+        Con Taskflow, puedes gestionar tus tareas y proyectos de manera eficiente y organizada, sin
+        importar la ubicación geográfica o la disponibilidad de los recursos.
       </motion.p>
 
       <motion.div
@@ -43,7 +44,7 @@ function Home() {
         </Button>
       </motion.div>
     </div>
-  )
+  );
 }
 
 export default Home;

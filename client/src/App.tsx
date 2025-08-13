@@ -8,7 +8,7 @@ function App() {
         <HomeLayout />
       </div>
     </ThemeProvider>
-  )
+  );
 }
 
 export default App;
