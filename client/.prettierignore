@@ -6,7 +6,11 @@ vite.config.ts
 eslint.config.js
 components.json
 jsrepo.json
+vite-env.d.ts
 README.md
+package-lock.json
+package.json
+prettier.config.js
 
 src/components/ui/*
 src/blocks/*

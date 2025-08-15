@@ -7,13 +7,13 @@ import ShinyText from "@/blocks/TextAnimations/ShinyText/ShinyText";
 
 function Home() {
   return (
-    <div className="flex flex-col justify-center items-center flex-1 w-full text-white">
+    <div className="flex w-full flex-1 flex-col items-center justify-center text-white">
       <motion.div
         initial={{ opacity: 0, y: -25 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        <h1 className="text-6xl font-bold text-center">
+        <h1 className="text-center text-6xl font-bold">
           Bienvenido a <ShinyText text="Taskflow" disabled={false} speed={2} />
         </h1>
 
@@ -26,7 +26,7 @@ function Home() {
         initial={{ opacity: 0, filter: "blur(2px)", scale: 0.8 }}
         animate={{ opacity: 1, filter: "blur(0px)", scale: 1 }}
         transition={{ duration: 1 }}
-        className="mt-8 text-center text-gray-200 max-w-2xl"
+        className="mt-8 max-w-2xl text-center text-gray-200"
       >
         Con Taskflow, puedes gestionar tus tareas y proyectos de manera eficiente y organizada, sin
         importar la ubicación geográfica o la disponibilidad de los recursos.
@@ -38,7 +38,7 @@ function Home() {
         transition={{ duration: 1 }}
         className="mt-6"
       >
-        <Button className="bg-white text-black/90 hover:bg-white/80 cursor-pointer">
+        <Button className="cursor-pointer bg-white text-black/90 hover:bg-white/80">
           Comenzar
           <ArrowRight className="h-4 w-4" />
         </Button>
