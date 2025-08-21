@@ -1,3 +1,4 @@
+import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 
@@ -5,7 +6,11 @@ import { Button } from "@/components/ui/button";
 
 import ShinyText from "@/blocks/TextAnimations/ShinyText/ShinyText";
 
-function Home() {
+export const Route = createFileRoute("/(main)/_layout/")({
+  component: RouteComponent,
+});
+
+function RouteComponent() {
   return (
     <div className="flex w-full flex-1 flex-col items-center justify-center text-white">
       <motion.div
@@ -46,5 +51,3 @@ function Home() {
     </div>
   );
 }
-
-export default Home;
